@@ -1,0 +1,13 @@
+1. Sender uses fake domain g0oglemail.com (0 instead of o).
+
+2. Real bounce messages don’t promote offers like “Unbox Stanley Now 🎁”.
+
+3. Contains suspicious “Confirm Now” call-to-action.
+
+4. Has an unnecessary attachment (possible malware).
+
+5. Mentions fake/nonexistent email domain @google.com.
+
+6. Real system notices are plain, not mixed with ads.
+
+7. Gmail flagged it as phishing due to known patterns.
